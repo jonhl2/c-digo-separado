@@ -1,0 +1,393 @@
+/*estilos genrales **************/
+* {
+
+    margin: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+
+}
+
+main {
+    width: 100vw;
+    background-color: rgb(211, 143, 211);
+
+}
+
+h1 {
+    padding: 1rem;
+
+    font-family: "Gloria Hallelujah", cursive;
+    display: flex;
+    justify-content: center;
+    color: #0072c6;
+    align-items: center;
+}
+
+/* estilos para el header ****************/
+.header--pagina {
+    width: 100vw;
+    font-family: "Pacifico", cursive;
+    background-color: rgb(209, 251, 253);
+    font-size: x-large;
+    color: rgb(91, 8, 234);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.header--pagina p {
+    font-size: larger;
+    color: rgb(91, 8, 234);
+    align-items: center;
+
+}
+
+/* estilos para la barra de navegacion *******/
+nav {
+    width: 100vw;
+
+    background-color: darkblue;
+
+    margin-top: 20 px;
+
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: space-evenly;
+    font-family: "Josefin Sans", sans-serif;
+    font-size: 1rem;
+    margin: 0;
+
+}
+
+a {
+    text-decoration: none;
+    color: white;
+
+}
+
+/*estilos seccion inicio****************/
+.video {
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 2rem;
+    flex-direction: column;
+    align-items: center;
+
+
+}
+
+.video video {
+    height: 60vh;
+    background-color: antiquewhite;
+}
+
+.video h2 {
+    font-family: "Oregano", cursive;
+    text-align: center;
+    color: #1c0bd7b3;
+    display: flex;
+    justify-content: center;
+}
+
+/* estilos sección productos ***********/
+#productos {
+
+    margin-bottom: 1rem;
+
+}
+
+#productos h2 {
+    font-family: "Oregano", cursive;
+    text-align: center;
+    color: #1c0bd7b3;
+
+}
+
+/* este la parte de los estilos para las cards de los productos *****/
+
+.card .imagen {
+    height: 10rem;
+    width: 10rem;
+
+}
+
+#productos .contImagen {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#productos .boton {
+    background-color: #a800c6;
+    color: aliceblue;
+}
+
+
+/* estilos del carrito *************************/
+
+#carrito {
+
+    padding-bottom: 2rem;
+    color: white;
+}
+
+#carrito .container {
+    border-radius: 20px;
+
+}
+
+
+/* estilos sección nosotros *+++++++++++++++++++*/
+
+
+#nosotros {
+    width: 100vw;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    background-color: beige;
+    align-items: center;
+    padding-bottom: 2rem;
+}
+
+.nosotros {
+    width: 80%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    padding: 1rem;
+
+}
+
+.nosotros h2 {
+    text-align: center;
+    font-family: "Oregano", cursive;
+    color: #5c0bd7b3;
+}
+
+.nosotros p {
+    width: 100vw;
+    display: flex;
+    flex-wrap: wrap;
+    text-align: justify;
+    padding: 1rem;
+    font-family: "Oregano", cursive;
+    color: rgb(249, 249, 249);
+    margin: 1rem;
+    background-color: rgb(160, 100, 193);
+    font-size: clamp(1rem, 2.5vw, 4rem);
+}
+
+.nosotros img {
+    width: 40vw;
+
+}
+
+
+/* estilos sección contacto *************/
+
+.contacto--contenedor {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    padding-bottom: 2rem;
+    padding-top: 1rem;
+    flex-wrap: wrap;
+    gap: 2rem;
+    align-items: center;
+}
+
+#contacto h2 {
+    font-family: "Oregano", cursive;
+    text-align: center;
+    color: #1c0bd7b3;
+    margin-top: 1rem;
+}
+
+.contacto--datos {
+    background-image: url(../imagenes/Logo.png);
+    background-size: cover;
+    opacity: 0.8;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 2rem;
+    padding-right: 2rem;
+    margin-bottom: 1rem;
+    width: 20rem;
+    gap: 2rem;
+
+}
+
+.contacto--datos legend {
+    color: aliceblue;
+    font-weight: bolder;
+}
+
+.contacto--datos label {
+    color: rgb(1, 0, 16);
+    font-weight: bolder;
+    
+}
+
+#contacto input,
+textarea {
+
+    line-height: 1rem;
+}
+
+#contacto input:focus,
+textarea:focus {
+    background-color: #a800c6;
+    color: white;
+    transition: all 2s;
+}
+
+.botones {
+    display: flex;
+    justify-content: space-between;
+    margin-top: .5rem;
+    margin-bottom: 0.5rem;
+}
+
+.contacto--datos button {
+    background-color: #612491;
+    width: 5rem;
+    color: white;
+
+}
+
+
+/* Nuevo estilo section reseñas con grid ***********/
+
+#resenias {
+    padding: 3rem;
+}
+
+#resenias h2 {
+    font-family: "Oregano", cursive;
+    text-align: center;
+    color: #1c0bd7b3;
+    margin-bottom: 2rem;
+}
+
+.resenias--contenedor {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr));
+    gap: 2rem;
+    justify-content: center;
+    justify-items: center;
+}
+
+.card {
+    width: 20rem;
+    height: 25rem;
+    border: 1px solid black;
+    padding: 2rem;
+    text-align: center;
+    border-radius: 10px;
+    background-color: beige;
+    /*para dar efecto 3D*/
+    box-shadow: 4px 4px 6px rgba(0, 0, 0, 0.5);
+    /*para hacer el efecto de resaltado (transición) al pasar el mouse aplicando el Hover*/
+    transition: transform 0.5s box-shadow 0.5s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 10px 10px 15px rgba(0, 0, 0, 0.3);
+}
+
+.card img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 50%;
+}
+
+.card--contenido {
+    margin-top: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+
+/* estilos del footer *******************/
+.footer--pagina {
+    width: 100vw;
+    background-color: rgb(209, 251, 253);
+    color: rgb(0, 0, 0);
+    font-size: smaller;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    font-family: "Josefin Sans", sans-serif;
+    flex-wrap: wrap;
+}
+
+.correo {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.footer--texto {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+.whatsapp {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+i {
+    font-size: 24px;
+    margin: 10px;
+    color: #333;
+}
+
+.fa-whatsapp {
+    color: #25D366;
+}
+
+.fa-envelope {
+    color: #0072c6;
+}
+
+/* Media queries*/
+
+@media(max-width: 600px) {
+    .video {
+
+        display: none;
+    }
+
+    h1 {
+        font-size: 1.2rem;
+        font-weight: bolder;
+    }
+
+    .header--pagina p {
+        font-size: smaller;
+
+    }
+
+}

@@ -1,0 +1,67 @@
+[
+    {
+        "id": 1,
+        "img": "./imagenes/productos/zanahoria.png",
+        "nombre": "Zanahoria",
+        "descripcion": "Torta de Zanahoria de 22cm doble capa (32 raciones)",
+        "precio": 65500.00
+        
+    },
+    { 
+        "id": 2, 
+        "img": "./imagenes/productos/piña.png",
+        "nombre": "Piña", 
+        "descripcion": "Torta de Piña de 22cm única capa (16 raciones)", 
+        "precio": 45500.00 
+    },
+    { 
+        "id": 3, 
+        "img": "./imagenes/productos/choco&choco.png",
+        "nombre": "Chocolate", 
+        "descripcion": "Torta de chocolate B&W de 22cm doble capa (32 raciones)", 
+        "precio": 68000.00  
+    },
+    { 
+        "id": 4,
+        "img": "./imagenes/productos/bienmesabe_coco_2sf.png",
+        "nombre": "Bienmesabe", 
+        "descripcion": "Torta Bienmesabe de coco de 22cm única capa (16 raciones)", 
+        "precio": 38500.00 
+    },
+    { 
+        "id": 5, 
+        "img": "./imagenes/productos/tres_leches.png",
+        "nombre": "Tres Leches", 
+        "descripcion": "Torta de 3 Leches de 22cm única capa (16 raciones)", 
+        "precio": 38500.00 
+    },
+    { 
+        "id": 6, 
+        "img": "./imagenes/productos/piña_colada.png",
+        "nombre": "Piña Colada", 
+        "descripcion": "Torta de Piña Colada de 22cm doble capa (32 raciones)", 
+        "precio": 60500.00 
+    },
+    { 
+        "id": 7, 
+        "img": "./imagenes/productos/navideña.png",
+        "nombre": "Navideña", 
+        "descripcion": "Torta Navideña de 22cm única capa (16 raciones)", 
+        "precio": 45500.00  
+    },
+    { 
+        "id": 8, 
+        "img": "./imagenes/productos/coco&dulce_de_leche.png",
+        "nombre": "Coco y Dulce de Leche", 
+        "descripcion": "Torta de coco y DDLL de 22cm única capa (16 raciones)", 
+        "precio": 40500.00 
+    },
+    { 
+        "id": 9, 
+        "img": "./imagenes/productos/Vainilla&chocolate.png",
+        "nombre": "Vainilla Y Chocolate", 
+        "descripcion": "Torta de Vainilla y Chocolate de 22cm doble capa (32 raciones)", 
+        "precio": 60500.00  
+    }
+   
+]
